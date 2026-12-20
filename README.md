@@ -1,6 +1,6 @@
 # Quality-Aware Loss (QAL)
 
-**WACV 2026** | [Published paper](https://openaccess.thecvf.com/content/WACV2026/html/Meshram_QAL__A_Loss_for_Recall-Precision_Balance_in_3D_Reconstruction_WACV_2026_paper.html)
+**WACV 2026** | [Project website](https://droneslab.github.io/qal/) | [Published paper](https://openaccess.thecvf.com/content/WACV2026/html/Meshram_QAL__A_Loss_for_Recall-Precision_Balance_in_3D_Reconstruction_WACV_2026_paper.html)
 
 Official PyTorch implementation of *Quality-Aware Loss for 3D Point Cloud Completion*.
 
