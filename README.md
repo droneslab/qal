@@ -1,6 +1,6 @@
 # Quality-Aware Loss (QAL)
 
-**WACV 2025** | [Paper (arXiv:2511.17824)](https://arxiv.org/abs/2511.17824)
+**WACV 2026** | [Published paper](https://openaccess.thecvf.com/content/WACV2026/html/Meshram_QAL__A_Loss_for_Recall-Precision_Balance_in_3D_Reconstruction_WACV_2026_paper.html)
 
 Official PyTorch implementation of *Quality-Aware Loss for 3D Point Cloud Completion*.
 
@@ -82,14 +82,14 @@ QAL is a drop-in replacement for Chamfer Distance that improves coverage by +4.3
 
 If you find this work helpful, please consider citing:
 ```bibtex
-@article{meshram2025qal,
-  title={QAL: A Loss for Recall--Precision Balance in 3D Reconstruction},
-  author={Meshram, Pranay and Turkar, Yash and Singh, Kartikeya and Masilamani, Praveen Raj and Adhivarahan, Charuvahan and Dantu, Karthik},
-  journal={arXiv preprint arXiv:2511.17824},
-  year={2025}
+@InProceedings{Meshram_2026_WACV,
+    author    = {Meshram, Pranay and Turkar, Yash and Singh, Kartikeya and Masilamani, Praveen Raj and Adhivarahan, Charuvahan and Dantu, Karthik},
+    title     = {QAL : A Loss for Recall-Precision Balance in 3D Reconstruction},
+    booktitle = {Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)},
+    month     = {March},
+    year      = {2026},
+    pages     = {7965-7974}
 }
 ```
-
-**Note**: This will be updated to the WACV proceedings citation upon publication.
 
 Contact: [pranaywa@buffalo.edu]
